@@ -1,6 +1,10 @@
 OWNERDOMAIN=dropofcontact-crypto.github.io
 google.com, pub-2511824724810076, DIRECT, f08c47fec0942fa0
 
+# Liftoff Monetize (AdMob SDK bidding)
+liftoff.ai, 6b1e1b503bfc1cbbebb05361, DIRECT, c107d686becd2d77
+vungle.com, 6b1e1b503bfc1cbbebb05361, DIRECT, c107d686becd2d77
+
 # Unity
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
